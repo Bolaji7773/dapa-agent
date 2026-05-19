@@ -1,0 +1,27 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+.env.*
+!.env.example
+
+# Session / local DB fallbacks (may contain hunt data)
+data/
+agent/data/
+**/dapa_sessions.json
+**/dapa_pg_fallback.json
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Reports / temp PoCs written during hunts
+/tmp/
+*.log
+
+# Local audit samples / large vendored trees (clone targets, not DAPA source)
+doc/bug1/
+*.zip
